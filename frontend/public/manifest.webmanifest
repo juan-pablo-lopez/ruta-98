@@ -1,0 +1,15 @@
+{
+  "name": "Ruta 98",
+  "short_name": "Ruta 98",
+  "description": "Plan de entrenamiento de 98 días.",
+  "start_url": "/ruta-98/",
+  "scope": "/ruta-98/",
+  "display": "standalone",
+  "background_color": "#faf6f2",
+  "theme_color": "#ea580c",
+  "icons": [
+    { "src": "ruta-98.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" },
+    { "src": "apple-touch-icon.png", "type": "image/png", "sizes": "180x180" }
+  ]
+}
