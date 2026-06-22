@@ -1,0 +1,822 @@
+{
+  "totalDays": 98,
+  "raceDay": 98,
+  "freeLoopEnd": 97,
+  "days": [
+    {
+      "day": 1,
+      "daysToRace": 97,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 2,
+      "daysToRace": 96,
+      "type": "workout",
+      "lines": [
+        "5 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 3,
+      "daysToRace": 95,
+      "type": "workout",
+      "lines": [
+        "10 minutos = Calentamiento",
+        "1 minuto rápido + 1 minuto caminando = 8 repeticiones"
+      ]
+    },
+    {
+      "day": 4,
+      "daysToRace": 94,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 5,
+      "daysToRace": 93,
+      "type": "workout",
+      "lines": [
+        "35 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 6,
+      "daysToRace": 92,
+      "type": "workout",
+      "lines": [
+        "40 minutos = Bicicleta o natación"
+      ]
+    },
+    {
+      "day": 7,
+      "daysToRace": 91,
+      "type": "workout",
+      "lines": [
+        "6 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 8,
+      "daysToRace": 90,
+      "type": "workout",
+      "lines": [
+        "35 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 9,
+      "daysToRace": 89,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 10,
+      "daysToRace": 88,
+      "type": "workout",
+      "lines": [
+        "5 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 11,
+      "daysToRace": 87,
+      "type": "workout",
+      "lines": [
+        "40 minutos = Bicicleta o natación"
+      ]
+    },
+    {
+      "day": 12,
+      "daysToRace": 86,
+      "type": "workout",
+      "lines": [
+        "10 minutos = Calentamiento",
+        "3 minutos trote + 1 minuto caminando = 7 repeticiones"
+      ]
+    },
+    {
+      "day": 13,
+      "daysToRace": 85,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 14,
+      "daysToRace": 84,
+      "type": "workout",
+      "lines": [
+        "45 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 15,
+      "daysToRace": 83,
+      "type": "workout",
+      "lines": [
+        "40 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 16,
+      "daysToRace": 82,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 17,
+      "daysToRace": 81,
+      "type": "workout",
+      "lines": [
+        "10 minutos = Calentamiento",
+        "6 minutos trote rápido + 2 minuto caminando = 4 repeticiones"
+      ]
+    },
+    {
+      "day": 18,
+      "daysToRace": 80,
+      "type": "workout",
+      "lines": [
+        "40 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 19,
+      "daysToRace": 79,
+      "type": "workout",
+      "lines": [
+        "40 minutos = Bicicleta o natación"
+      ]
+    },
+    {
+      "day": 20,
+      "daysToRace": 78,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 21,
+      "daysToRace": 77,
+      "type": "workout",
+      "lines": [
+        "10 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 22,
+      "daysToRace": 76,
+      "type": "workout",
+      "lines": [
+        "35 minutos = Paso fácil",
+        "Libre = Abdominales"
+      ]
+    },
+    {
+      "day": 23,
+      "daysToRace": 75,
+      "type": "workout",
+      "lines": [
+        "30 minutos = Trote incremental",
+        "5 minutos = Trote rápido",
+        "5 minutos = Velocidad",
+        "10 minutos = Enfriamiento"
+      ]
+    },
+    {
+      "day": 24,
+      "daysToRace": 74,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 25,
+      "daysToRace": 73,
+      "type": "workout",
+      "lines": [
+        "45 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 26,
+      "daysToRace": 72,
+      "type": "workout",
+      "lines": [
+        "4 km = Calentamiento",
+        "400 metros trote + 200 metros caminando = 8 repeticiones"
+      ]
+    },
+    {
+      "day": 27,
+      "daysToRace": 71,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 28,
+      "daysToRace": 70,
+      "type": "workout",
+      "lines": [
+        "1:10 horas = Paso fácil"
+      ]
+    },
+    {
+      "day": 29,
+      "daysToRace": 69,
+      "type": "workout",
+      "lines": [
+        "5 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 30,
+      "daysToRace": 68,
+      "type": "workout",
+      "lines": [
+        "15 minutos = Calentamiento",
+        "2 minuto rápido + 1 minuto caminando = 5 repeticiones",
+        "5 minutos = Enfriamiento"
+      ]
+    },
+    {
+      "day": 31,
+      "daysToRace": 67,
+      "type": "workout",
+      "lines": [
+        "45 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 32,
+      "daysToRace": 66,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 33,
+      "daysToRace": 65,
+      "type": "workout",
+      "lines": [
+        "50 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 34,
+      "daysToRace": 64,
+      "type": "workout",
+      "lines": [
+        "5 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 35,
+      "daysToRace": 63,
+      "type": "workout",
+      "lines": [
+        "5 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 36,
+      "daysToRace": 62,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 37,
+      "daysToRace": 61,
+      "type": "workout",
+      "lines": [
+        "40 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 38,
+      "daysToRace": 60,
+      "type": "workout",
+      "lines": [
+        "20 minutos = Calentamiento",
+        "1 minuto rápido + 1 minuto caminando = 10 repeticiones",
+        "5 minutos = Enfriamiento"
+      ]
+    },
+    {
+      "day": 39,
+      "daysToRace": 59,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 40,
+      "daysToRace": 58,
+      "type": "workout",
+      "lines": [
+        "40 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 41,
+      "daysToRace": 57,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 42,
+      "daysToRace": 56,
+      "type": "workout",
+      "lines": [
+        "6 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 43,
+      "daysToRace": 55,
+      "type": "workout",
+      "lines": [
+        "50 minutos = Bicicleta o natación"
+      ]
+    },
+    {
+      "day": 44,
+      "daysToRace": 54,
+      "type": "workout",
+      "lines": [
+        "8 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 45,
+      "daysToRace": 53,
+      "type": "workout",
+      "lines": [
+        "3 km = Calentamiento",
+        "200 metros rápido + 200 metros casi caminando = 8 repeticiones",
+        "2 km = Enfriamiento"
+      ]
+    },
+    {
+      "day": 46,
+      "daysToRace": 52,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 47,
+      "daysToRace": 51,
+      "type": "workout",
+      "lines": [
+        "40 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 48,
+      "daysToRace": 50,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 49,
+      "daysToRace": 49,
+      "type": "workout",
+      "lines": [
+        "1:20 horas = Paso fácil"
+      ]
+    },
+    {
+      "day": 50,
+      "daysToRace": 48,
+      "type": "workout",
+      "lines": [
+        "45 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 51,
+      "daysToRace": 47,
+      "type": "workout",
+      "lines": [
+        "5 km = Paso fácil",
+        "3 km = Trote rápido",
+        "1 km = Sprint"
+      ]
+    },
+    {
+      "day": 52,
+      "daysToRace": 46,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 53,
+      "daysToRace": 45,
+      "type": "workout",
+      "lines": [
+        "40 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 54,
+      "daysToRace": 44,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 55,
+      "daysToRace": 43,
+      "type": "workout",
+      "lines": [
+        "45 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 56,
+      "daysToRace": 42,
+      "type": "workout",
+      "lines": [
+        "14 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 57,
+      "daysToRace": 41,
+      "type": "workout",
+      "lines": [
+        "50 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 58,
+      "daysToRace": 40,
+      "type": "workout",
+      "lines": [
+        "2 km = Calentamiento",
+        "6 km = Trote rápido",
+        "2 km = Enfriamiento"
+      ]
+    },
+    {
+      "day": 59,
+      "daysToRace": 39,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 60,
+      "daysToRace": 38,
+      "type": "workout",
+      "lines": [
+        "50 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 61,
+      "daysToRace": 37,
+      "type": "workout",
+      "lines": [
+        "1 hora = Bicicleta o natación"
+      ]
+    },
+    {
+      "day": 62,
+      "daysToRace": 36,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 63,
+      "daysToRace": 35,
+      "type": "workout",
+      "lines": [
+        "16 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 64,
+      "daysToRace": 34,
+      "type": "workout",
+      "lines": [
+        "1 hora = Paso fácil"
+      ]
+    },
+    {
+      "day": 65,
+      "daysToRace": 33,
+      "type": "workout",
+      "lines": [
+        "20 minutos = Calentamiento",
+        "200 metros de pendiente a trote rápido + Caminando el regreso = 10 repeticiones",
+        "15 minutos = Enfriamiento"
+      ]
+    },
+    {
+      "day": 66,
+      "daysToRace": 32,
+      "type": "workout",
+      "lines": [
+        "40 minutos = Bicicleta o natación"
+      ]
+    },
+    {
+      "day": 67,
+      "daysToRace": 31,
+      "type": "workout",
+      "lines": [
+        "15 minutos = Calentamiento",
+        "2 minuto rápido + 1 minuto caminando = 8 repeticiones",
+        "5 minutos = Enfriamiento"
+      ]
+    },
+    {
+      "day": 68,
+      "daysToRace": 30,
+      "type": "workout",
+      "lines": [
+        "1 hora = Paso fácil"
+      ]
+    },
+    {
+      "day": 69,
+      "daysToRace": 29,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 70,
+      "daysToRace": 28,
+      "type": "workout",
+      "lines": [
+        "18 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 71,
+      "daysToRace": 27,
+      "type": "workout",
+      "lines": [
+        "1 hora = Paso fácil"
+      ]
+    },
+    {
+      "day": 72,
+      "daysToRace": 26,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 73,
+      "daysToRace": 25,
+      "type": "workout",
+      "lines": [
+        "50 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 74,
+      "daysToRace": 24,
+      "type": "workout",
+      "lines": [
+        "15 minutos = Calentamiento",
+        "1 minuto rápido + 1 minuto caminando = 10 repeticiones",
+        "15 minutos = Enfriamiento"
+      ]
+    },
+    {
+      "day": 75,
+      "daysToRace": 23,
+      "type": "workout",
+      "lines": [
+        "10 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 76,
+      "daysToRace": 22,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 77,
+      "daysToRace": 21,
+      "type": "workout",
+      "lines": [
+        "20 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 78,
+      "daysToRace": 20,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 79,
+      "daysToRace": 19,
+      "type": "workout",
+      "lines": [
+        "15 minutos = Trote",
+        "Ejercicios de técnica",
+        "200 metros rápido + 200 metros casi caminando = 10 repeticiones",
+        "15 minutos = Trote"
+      ]
+    },
+    {
+      "day": 80,
+      "daysToRace": 18,
+      "type": "workout",
+      "lines": [
+        "1 hora = Paso fácil"
+      ]
+    },
+    {
+      "day": 81,
+      "daysToRace": 17,
+      "type": "workout",
+      "lines": [
+        "20 minutos = Calentamiento",
+        "200 metros de pendiente a trote rápido + Caminando el regreso = 8 repeticiones",
+        "15 minutos = Enfriamiento"
+      ]
+    },
+    {
+      "day": 82,
+      "daysToRace": 16,
+      "type": "workout",
+      "lines": [
+        "1 hora = Bicicleta o natación + Sentadillas/Abdominales"
+      ]
+    },
+    {
+      "day": 83,
+      "daysToRace": 15,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 84,
+      "daysToRace": 14,
+      "type": "free",
+      "lines": [
+        "Libre"
+      ]
+    },
+    {
+      "day": 85,
+      "daysToRace": 13,
+      "type": "workout",
+      "lines": [
+        "40 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 86,
+      "daysToRace": 12,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 87,
+      "daysToRace": 11,
+      "type": "workout",
+      "lines": [
+        "15 minutos = Calentamiento",
+        "200 metros de pendiente a trote rápido + Caminando el regreso = 7 repeticiones",
+        "15 minutos = Enfriamiento"
+      ]
+    },
+    {
+      "day": 88,
+      "daysToRace": 10,
+      "type": "workout",
+      "lines": [
+        "1 hora = Bicicleta o natación + Sentadillas/Abdominales"
+      ]
+    },
+    {
+      "day": 89,
+      "daysToRace": 9,
+      "type": "workout",
+      "lines": [
+        "8 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 90,
+      "daysToRace": 8,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 91,
+      "daysToRace": 7,
+      "type": "workout",
+      "lines": [
+        "11 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 92,
+      "daysToRace": 6,
+      "type": "workout",
+      "lines": [
+        "35 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 93,
+      "daysToRace": 5,
+      "type": "recovery",
+      "lines": [
+        "Masaje de descarga en piernas"
+      ]
+    },
+    {
+      "day": 94,
+      "daysToRace": 4,
+      "type": "workout",
+      "lines": [
+        "8 km = Paso fácil"
+      ]
+    },
+    {
+      "day": 95,
+      "daysToRace": 3,
+      "type": "workout",
+      "lines": [
+        "30 minutos = Paso fácil"
+      ]
+    },
+    {
+      "day": 96,
+      "daysToRace": 2,
+      "type": "rest",
+      "lines": [
+        "Descanso"
+      ]
+    },
+    {
+      "day": 97,
+      "daysToRace": 1,
+      "type": "workout",
+      "lines": [
+        "5 km = Afloje de piernas"
+      ]
+    },
+    {
+      "day": 98,
+      "daysToRace": 0,
+      "type": "race",
+      "lines": [
+        "Día de la carrera"
+      ]
+    }
+  ]
+}
